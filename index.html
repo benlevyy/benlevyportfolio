@@ -269,7 +269,7 @@
         </div>
         <span class="tag">Imaging Hardware · Glass Imaging</span>
         <h3>Camera Prototypes &amp; Optical Test Automation</h3>
-        <p>Built a working security camera prototype from off-the-shelf hardware to validate the imaging pipeline ahead of custom optics, designed lens housings for unreleased optics, and automated the photo data collection rig — cutting experiment duration by 30%.</p>
+        <p>Built an automated photo data collection system, instrumenting the rig with sensors to monitor capture conditions and enforce dataset quality — cutting experiment duration by 30%. Also built a working security camera MVP to validate product use-cases for potential customers, and designed and tested novel lens housings for unreleased optics.</p>
       </div>
 
       <div class="project-card">
@@ -452,7 +452,7 @@
         <div class="experience-body">
           <h3 class="experience-role">Mechatronics Engineering Intern</h3>
           <span class="experience-company">Glass Imaging</span>
-          <p class="experience-desc">Built a working security camera prototype from off-the-shelf hardware to validate the imaging pipeline on real hardware ahead of custom optics. Designed and tested novel lens housings for unreleased optics, iterating mechanical concepts against the ML team's imaging requirements. Also built an automated photo data collection system, instrumenting the rig with sensors to monitor capture conditions and enforce dataset quality, which cut experiment duration by 30%.</p>
+          <p class="experience-desc">Built an automated photo data collection system, instrumenting the rig with sensors to monitor capture conditions and enforce dataset quality, which cut experiment duration by 30%. Built a working security camera MVP to validate product use-cases for potential customers. Designed and tested novel lens housings for unreleased optics alongside another engineer, iterating mechanical concepts against the ML team's imaging requirements.</p>
         </div>
       </div>
 
@@ -817,22 +817,22 @@
         links: []
       },
       "Camera Prototypes & Optical Test Automation": {
-        tag: "Imaging Hardware · Glass Imaging",
+        tag: "Imaging Hardware \u00b7 Glass Imaging",
         images: [],
         description: `
           <div class="modal-section">
-            <h4>The Challenge</h4>
-            <blockquote>Glass Imaging builds computational camera systems where the optics and the ML model are co-designed. That creates a chicken-and-egg problem: the ML team needs real image data before the custom optics exist, and the optics team needs imaging requirements before they can commit to a design.</blockquote>
+            <h4>Automated Photo Data Collection</h4>
+            <p>The bulk of my work was an automated photo data collection system. I instrumented the capture rig with sensors to monitor capture conditions and enforce dataset quality, so bad sessions got caught during collection rather than after a model had trained on them. Automating the loop cut experiment duration by 30%.</p>
           </div>
 
           <div class="modal-section">
-            <h4>Unblocking the Imaging Pipeline</h4>
-            <p>I built a working security camera prototype out of off-the-shelf hardware so the imaging pipeline could be validated on real hardware ahead of the custom optics. That gave the ML team real captures to work against months before final hardware existed. In parallel I designed and tested novel lens housings for unreleased optics, iterating mechanical concepts directly against the ML team's imaging requirements.</p>
+            <h4>Security Camera MVP</h4>
+            <p>I built a working security camera MVP to validate product use-cases with potential customers.</p>
           </div>
 
           <div class="modal-section">
-            <h4>Automating Data Collection</h4>
-            <blockquote>Hand-collected image datasets drift: lighting shifts, the rig gets bumped, and nobody notices until the model trains on bad data. I automated the capture rig and instrumented it to police its own conditions.</blockquote>
+            <h4>Lens Housings</h4>
+            <p>Designed and tested novel lens housings for unreleased optics, iterating mechanical concepts against the ML team's imaging requirements.</p>
           </div>
 
           <div class="modal-section">
@@ -873,30 +873,21 @@
                 <line x1="345" y1="102" x2="375" y2="102" stroke="#D1D5DB" stroke-width="1"/>
                 <polygon points="373,98 381,102 373,106" fill="#D1D5DB"/>
                 <!-- CNN Models label -->
-                <text x="420" y="135" text-anchor="middle" fill="#9CA3AF" font-size="7" font-family="Inter, sans-serif">→ CNN Models</text>
+                <text x="420" y="135" text-anchor="middle" fill="#9CA3AF" font-size="7" font-family="Inter, sans-serif">&#8594; CNN Models</text>
               </svg>
             </div>
-          </div>
-
-          <div class="modal-section">
-            <h4>Technical Challenges</h4>
-            <ul>
-              <li>System integration: stepper, camera, IMU, and RP2040 working reliably unattended</li>
-              <li>Sensing capture conditions well enough to reject bad frames automatically</li>
-              <li>Designing housings for optics whose specs were still moving</li>
-            </ul>
           </div>
 
           <div class="modal-section">
             <h4>Impact</h4>
             <div class="modal-stats">
               <div class="modal-stat-box"><span class="stat-value">30%</span><span class="stat-label">Shorter Experiments</span></div>
-              <div class="modal-stat-box"><span class="stat-value">Pre-Optics</span><span class="stat-label">Pipeline Validation</span></div>
+              <div class="modal-stat-box"><span class="stat-value">MVP</span><span class="stat-label">Customer Use-Case Validation</span></div>
               <div class="modal-stat-box"><span class="stat-value">Enforced</span><span class="stat-label">Dataset Quality</span></div>
             </div>
           </div>
         `,
-        skills: ["MicroPython", "RP2040", "SolidWorks", "Stepper Motors", "Optical Systems", "Lens Housing Design", "Rapid Prototyping", "PCB Design", "Automation", "Data Pipeline", "CNN Support", "IMU"],
+        skills: ["MicroPython", "RP2040", "SolidWorks", "Stepper Motors", "IMU", "Optical Systems", "Lens Housing Design", "Rapid Prototyping", "Sensor Instrumentation", "Automation", "Data Pipeline"],
         links: []
       },
       "ML Fracture Classification": {
